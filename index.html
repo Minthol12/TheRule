@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE PASSWORD GAME | OBLIVION</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-noise"></div>
+    <div class="vignette"></div>
+
+    <div class="interface-wrapper">
+        
+        <header class="game-header">
+            <div class="title-container">
+                <h1 class="main-title">THE<br>PASSWORD<br>GAME</h1>
+            </div>
+            
+            <div class="meta-data">
+                <div class="meta-item">
+                    <span class="label">VERSION</span>
+                    <span class="value">9.9.9_HARDCORE</span>
+                </div>
+                <div class="meta-item">
+                    <span class="label">SECURITY_LEVEL</span>
+                    <span class="value">IMPOSSIBLE</span>
+                </div>
+                <div class="meta-item">
+                    <span class="label">USER_STATUS</span>
+                    <span id="system-log" class="value status-waiting">IDLE</span>
+                </div>
+            </div>
+        </header>
+
+        <hr class="separator">
+
+        <main class="game-container">
+            
+            <section class="input-zone">
+                <div class="sticky-container">
+                    <div class="input-meta">
+                        <span class="input-id">ACCESS_KEY_BUFFER</span>
+                        <div class="counter-box">
+                            <span class="counter-label">LENGTH</span>
+                            <span id="char-count" class="counter-value">00</span>
+                        </div>
+                    </div>
+
+                    <div class="input-box-wrapper">
+                        <textarea 
+                            id="password-input" 
+                            placeholder="TYPE TO BEGIN THE SUFFERING..." 
+                            spellcheck="false"
+                            autofocus
+                        ></textarea>
+                    </div>
+
+                    <div class="warning-banner">
+                        <p>WARNING: ALL INPUTS ARE PERMANENT. ERRORS WILL BE PUNISHED.</p>
+                    </div>
+
+                    <div class="progress-wrapper">
+                        <div id="progress-bar" class="progress-fill"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="rules-zone">
+                <div class="rules-header">
+                    <h2>ACTIVE_CONSTRAINTS</h2>
+                </div>
+                
+                <div id="rules-container" class="rules-scroll-area">
+                    <div class="initial-prompt">
+                        <p>AWAITING FIRST CHARACTER INPUT TO INITIALIZE RULES...</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="game-footer">
+            <div class="footer-grid">
+                <div class="footer-cell">
+                    <span>SYSTEM_CLOCK:</span>
+                    <span id="timer">00:00:00</span>
+                </div>
+                <div class="footer-cell text-center">
+                    <span>NO_GHOSTS_ALLOWED</span>
+                </div>
+                <div class="footer-cell text-right">
+                    <span>© 2026 Zayne Bowen</span>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <div id="asset-preloader" style="display: none;">
+        <audio id="error-sound" src="https://www.soundjay.com/buttons/beep-01a.mp3"></audio>
+        <div id="captcha-temp-storage"></div>
+    </div>
+    <div id="victory-modal" class="modal-overlay">
+    <div class="modal-content">
+        <div class="modal-header">CRITICAL_SYSTEM_ALERT</div>
+        <div class="modal-body">
+            <h1 class="victory-title">CONGRATULATIONS.</h1>
+            <p>YOU HAVE SUCCESSFULLY WASTED YOUR TIME FOR ABSOLUTELY NOTHING. THERE IS NO PRIZE. NO GLORY. NO MEANING.</p>
+            <div class="terminal-text">> GO TOUCH GRASS immediately.</div>
+        </div>
+        <button class="modal-btn" onclick="location.reload()">REBOOT_SYSTEM</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+
+    </body>
+</html>
